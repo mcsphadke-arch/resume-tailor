@@ -1,0 +1,116 @@
+{
+  "personal": {
+    "name": "Manas Phadke",
+    "location": "Frisco, TX",
+    "phone": "(312) 560-2401",
+    "email": "mcsphadke@gmail.com",
+    "linkedin": "linkedin.com/in/manas-phadke-79a6752a"
+  },
+  "headlines": {
+    "traditional": "Grid Modernization & Digital Transformation Leader | ADMS / DERMS / OMS / EMS / SCADA",
+    "fractional": "Fractional Advisor & Builder | Grid Modernization | ADMS / DERMS / OMS / EMS",
+    "data_center": "Grid Infrastructure & Data Center Power Advisor | ADMS / DERMS / Interconnection",
+    "ai_builder": "AI Builder & Grid Strategy Advisor | Utilities + AI + Infrastructure"
+  },
+  "summaries": {
+    "traditional": "Senior utilities transformation executive with 20+ years of progressive experience across grid operations, consulting, and vendor ecosystem leadership. Proven track record in consultative selling ($10M+ in grid modernization deals), large-scale ADMS/DERMS/OMS implementation delivery, and thought leadership (DistribuTech 2020, 2022, 2024). Combines deep technical expertise in distribution grid technologies with strategic business acumen (MBA, University of Chicago Booth). Passionate about accelerating the energy transition, unlocking power capacity for AI and data center load growth, and building high-performing cross-functional teams.",
+    "fractional": "I help utilities and grid-tech startups navigate grid modernization — from strategy and vendor selection to implementation and product-market fit — and I build working prototypes to prove ideas fast. I combine 20+ years across grid operations, energy transition, and the utility buyer ecosystem with hands-on AI prototyping (ChatGPT, Claude, Copilot) to rapidly validate concepts before committing to full builds. Open to advisory retainers, board seats, and equity-based partnerships."
+  },
+  "experience": [
+    {
+      "employer": "Accenture",
+      "title": "Senior Manager, Utilities",
+      "dates": "2015 – Present",
+      "location": "Multiple Locations",
+      "bullets": [
+        "Led consultative selling efforts securing $10M+ in grid modernization deals; defined strategies aligned with client needs, technology solutions, and regulatory trends",
+        "Directed assessments, strategy, and cross-functional teams of 25+ across client, Accenture, and vendor organizations for OSI ADMS, DMS, DERMS, and DTS applications across multiple operating companies (Midwest IOU $5.4B)",
+        "Led 15+ member cross-functional team through 5 OSI ADMS suite cutovers (power flow, SCA, FLISR, DTS) including 2 remote cutovers during COVID-19; created go-live and defect management strategies (Midwest IOU $7.5B)",
+        "Led configuration, integration, business process, data assessments, go-live readiness and post go-live for first-in-USA Oracle OMS/OMA Agile implementation at a $3B+ Northeast utility",
+        "Planned and facilitated ADMS process and requirements alignment workshops with client and Schneider Electric stakeholders (West Coast IOU $21B)",
+        "Led vendor assessment initiative spanning 15+ vendors across the grid operations ecosystem; developed market-aligned roadmaps and best-fit solution recommendations",
+        "Co-authored and presented at DistribuTech 2024 (AEP ADMS/DERMS integration), 2022 (Consumers Energy FLISR), and 2020 (operator adoption during ADMS implementation)",
+        "Hired, mentored, and developed analysts and consultants; led practice growth and training sessions for incoming cohorts",
+        "Builds working grid-operations POCs using AI tools (ChatGPT, Claude, GitHub Copilot) — turning decades of utility domain knowledge into functional prototypes for grid analytics, vendor evaluation tools, and go-to-market demos",
+        "Deep expertise in DER integration, data center power capacity planning, interconnection workflow automation, and grid-edge readiness — the hottest market in energy right now"
+      ]
+    },
+    {
+      "employer": "Structure Group",
+      "title": "Senior Consultant",
+      "dates": "2014 – 2015",
+      "location": "Frisco, TX",
+      "bullets": [
+        "Designed EMS requirements lifecycle management approach minimizing coverage risks; created current-state interface diagrams and program-level quality management strategy",
+        "Developed 3-year strategy roadmap spanning multiple workstreams that formed the basis for capital-funded projects at utilities ranging from $1B to $3B",
+        "Partnered with international system operators and utilities to deliver compliance, testing, and strategic transformation initiatives"
+      ]
+    },
+    {
+      "employer": "CompuSharp",
+      "title": "Various Roles",
+      "dates": "2006 – 2014",
+      "location": "Little Rock, AR",
+      "bullets": [
+        "Managed 3-member global team to meet critical NERC regulatory deadline for a $3.3B Southwest utility; defined third-party EMS certification requirements and test execution strategy; improved testing efficiency by 20%",
+        "Developed real-time monitoring and reporting solutions for control center critical applications, saving $300K annually in labor costs while strengthening regulatory compliance",
+        "Restructured engineer training on real-time systems (state estimator, EMS applications); established mentoring program for 4 new engineers",
+        "Resolved critical-path data issues forcing project halt; evaluated root causes and obtained approval to restart project"
+      ]
+    },
+    {
+      "employer": "Collabera",
+      "title": "Senior Resource Executive",
+      "dates": "2004 – 2006",
+      "location": "Morristown, NJ",
+      "bullets": [
+        "Directed exclusive placement assignments for Fortune 500 energy and telecom clients with annual billings of $4M+; led 5-member recruiting team",
+        "Developed candidate pipeline strategies for Fortune 100 telecommunications client resulting in 40% improvement in placement cycle"
+      ]
+    }
+  ],
+  "fractional_offerings": [
+    {
+      "title": "AI-Powered POC Builds",
+      "description": "Rapid working prototypes for grid modernization, energy transition, and utility workflow tools using ChatGPT, Claude, and Copilot — weeks, not months"
+    },
+    {
+      "title": "Vendor Assessment Sprint",
+      "description": "2–4 week ADMS/DERMS vendor eval with scoring, shortlist, and board-ready recommendation"
+    },
+    {
+      "title": "Fractional VP, Grid Strategy",
+      "description": "10–20 hrs/week: strategy, roadmaps, vendor mgmt, implementation oversight, GTM narrative, investor positioning"
+    },
+    {
+      "title": "Advisory Board / Equity Partner",
+      "description": "Strategic advisor for grid-tech startups: open utility doors, shape product-market fit, de-risk GTM"
+    }
+  ],
+  "publications": [
+    "DistribuTech 2024: Enhancing Grid Flexibility: AEP's Key Considerations for ADMS and DERMS Integration (Co-author)",
+    "DistribuTech 2022: The FLISR Marathon: How Consumers Energy Focused on Incremental Value to Deliver Key Functionality (Co-author / Presenter)",
+    "DistribuTech 2020: Putting the Dispatchers and Operators in the Driving Seat During an ADMS Implementation (Co-author / Presenter)",
+    "DTECH 2027 Advisory Committee Candidate – Grid Modernization & Digital Transformation track"
+  ],
+  "education": [
+    "MBA – University of Chicago Booth School of Business (Dean's Commuter Award, Co-chair Booth Energy Club)",
+    "M.S., Electrical Engineering – Illinois Institute of Technology",
+    "B.S., Electrical Engineering – The MSU of Baroda",
+    "SAFe 6.0 Agilist Certified",
+    "Generative AI APIs for Practical Applications (Skillsoft, Feb 2026)",
+    "Reinvention with Agentic AI (Accenture, Dec 2025)",
+    "Executive Presence and Influence (INSEAD, Mar 2025)"
+  ],
+  "core_competencies": {
+    "grid_technologies": ["ADMS", "DERMS", "OMS/OMA", "DMS", "EMS", "SCADA", "FLISR", "DTS", "Distribution Automation", "AMI", "DER integration", "VPP", "interconnection", "data center power capacity"],
+    "vendor_ecosystems": ["OSI (AspenTech)", "Oracle Utilities", "Schneider Electric", "15+ vendor assessments"],
+    "leadership": ["Go-to-Market Strategy", "Consultative Selling", "Vendor Selection & RFPs", "Program Delivery", "Cross-Functional Team Leadership (25+)", "Thought Leadership & Publications", "AI Prompt Engineering", "Regulatory & Interconnection Readiness"]
+  },
+  "community": [
+    "Council Delegate and Board Member, Frisco ISD Middle School",
+    "Elementary Marathi Teacher at DFWMM Plano School",
+    "Faculty for incoming analyst training cohorts",
+    "Junior Achievement instructor in elementary schools"
+  ]
+}
